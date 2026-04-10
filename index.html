@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACED | Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h1 class="logo">ACED</h1>
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Association of Computer Science and Design</h2>
+            <p>Empowering students with technology and creativity</p>
+            <button id="join-btn">Join Now</button>
+        </div>
+    </section>
+
+    <section class="activities" id="activities">
+        <h2>Our Activities</h2>
+        <div class="cards">
+            <div class="card">
+                <span class="card-icon">⚙</span>
+                <h3>Workshops</h3>
+                <p>Hands-on sessions with industry tools and languages.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">⚡</span>
+                <h3>Hackathons</h3>
+                <p>24-hour build challenges with real problem statements.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">✦</span>
+                <h3>Design Challenges</h3>
+                <p>UI/UX sprints judged by working designers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="join-section" id="contact">
+        <h2>Become a Member</h2>
+        <form id="join-form">
+            <input type="text" id="name-input" placeholder="Your name" autocomplete="off">
+            <input type="email" id="email-input" placeholder="Your email" autocomplete="off">
+            <button type="submit">Submit</button>
+        </form>
+        <p id="form-msg"></p>
+    </section>
+
+    <div class="member-bar">
+        <span id="member-count">Members: loading...</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

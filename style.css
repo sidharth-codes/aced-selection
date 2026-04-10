@@ -1,0 +1,125 @@
+/* ─── BASE STYLES ─── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f8;
+    color: #1a1a2e;
+}
+
+/* ─── NAVIGATION ─── */
+.navbar {
+    display: block; 
+    background: #1a1a2e;
+    padding: 16px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #00d4aa;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    margin-left: auto;
+}
+
+.menu a {
+    color: #cdd6f4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* ─── HERO SECTION ─── */
+.hero {
+    position: relative;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+    padding: 120px 40px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #cdd6f4;
+    margin-bottom: 32px;
+}
+
+/* ─── ACTIVITIES ─── */
+.activities {
+    padding: 80px 40px;
+    background: #ffffff;
+}
+
+.cards {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.card {
+    background: #f4f6f8;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 28px;
+    width: 33%; 
+    text-align: center;
+}
+
+/* ─── FORMS & FOOTER ─── */
+.join-section {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+#join-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#join-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #cdd6f4;
+    border-radius: 6px;
+}
+
+.member-bar {
+    background: #1a1a2e;
+    color: #cdd6f4;
+    text-align: center;
+    padding: 14px;
+}
