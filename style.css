@@ -1,125 +1,96 @@
-/* ─── BASE STYLES ─── */
-*, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 body {
+    margin: 0;
     font-family: 'Segoe UI', sans-serif;
-    background: #f4f6f8;
-    color: #1a1a2e;
+    background: #fff8e1;
 }
 
-/* ─── NAVIGATION ─── */
+/* NAVBAR */
 .navbar {
-    display: block; 
-    background: #1a1a2e;
-    padding: 16px 40px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    background: #4caf50;
+    padding: 18px 40px;
 }
 
 .logo {
-    color: #00d4aa;
-    font-size: 26px;
-    font-weight: 700;
+    display: inline-block;
+    color: #ff00ff;
 }
 
+/* NAVBAR MENU */
 .menu {
     list-style: none;
     display: flex;
-    gap: 32px;
-    margin-left: auto;
+    align-items: center;
+    margin-left: 200px;
+    gap: 20px;
 }
 
-.menu a {
-    color: #cdd6f4;
-    text-decoration: none;
-    font-size: 14px;
+.menu li {
+    color: #0000ff;
 }
 
-/* ─── HERO SECTION ─── */
+
+.menu li:first-child {
+    margin-right: 120px;
+}
+
+.menu li:nth-child(3) {
+    margin-left: 100px;
+}
+
+/* HERO SECTION */
 .hero {
-    position: relative;
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
-    padding: 120px 40px;
+    background: #ff5722;
+    color: #00ffff;
+    padding: 80px 40px;
     text-align: center;
-    overflow: hidden;
 }
 
-.hero::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.5);
-    z-index: 0;
-}
-
-.hero-content {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.hero h2 {
-    font-size: 2.5rem;
-    color: #ffffff;
-    margin-bottom: 16px;
-}
 
 .hero p {
-    font-size: 1.1rem;
-    color: #cdd6f4;
-    margin-bottom: 32px;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto 10px auto;
 }
 
-/* ─── ACTIVITIES ─── */
+
+.hero h2 {
+    margin-top: 10px;
+}
+
+
+.hero button {
+    display: block;
+    margin-top: 20px;
+    margin-left: auto;
+    padding: 12px 20px;
+    border: none;
+    background: purple;
+    color: yellow;
+    border-radius: 5px;
+}
+
+/* ACTIVITIES */
 .activities {
-    padding: 80px 40px;
-    background: #ffffff;
+    padding: 60px 40px;
+    background: #e1bee7;
+}
+
+.activities h2 {
+    text-align: left;
+    margin-left: 80px;
+    color: red;
 }
 
 .cards {
     display: flex;
-    gap: 24px;
     justify-content: center;
+    gap: 20px;
 }
 
 .card {
-    background: #f4f6f8;
-    border: 1px solid #e0e0e0;
-    border-radius: 10px;
-    padding: 28px;
-    width: 33%; 
-    text-align: center;
-}
-
-/* ─── FORMS & FOOTER ─── */
-.join-section {
-    padding: 80px 40px;
-    text-align: center;
-}
-
-#join-form {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    max-width: 400px;
-    margin: 0 auto;
-}
-
-#join-form input {
-    width: 100%;
-    padding: 12px;
-    border: 1.5px solid #cdd6f4;
-    border-radius: 6px;
-}
-
-.member-bar {
-    background: #1a1a2e;
-    color: #cdd6f4;
-    text-align: center;
-    padding: 14px;
+    background: #00e676;
+    padding: 20px;
+    width: 220px;
+    border-radius: 8px;
+    color: #4a148c;
 }
